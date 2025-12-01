@@ -1,0 +1,32 @@
+{
+    "name": "Function",
+    "uri": "http://mirroonqaq.com/schema/bpmn/func",
+    "prefix": "func",
+    "xml": {
+      "tagAlias": "lowerCase"
+    },
+    "types": [
+      {
+        "name": "Parameter",
+        "superClass": [ "Element" ],
+        "properties": [
+          {
+            "name": "name",
+            "type": "String"
+          },
+          {
+            "name": "type",
+            "type": "String"
+          },
+          {
+            "name": "isArray",
+            "type": "Boolean"
+          },
+          {
+            "name": "isRequired",
+            "type": "Boolean"
+          }
+        ]
+      }
+    ]
+  }
